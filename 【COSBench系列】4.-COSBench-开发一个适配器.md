@@ -450,7 +450,7 @@ OSGI_BUNDLES="... cosbench-s3_${VERSION} cosbench-news3_${VERSION} ... cosbench-
 </workload>
 ```
 
-> 注意以下几点点：
+> 注意以下几点：
 >
 > 1. storage的type修改为news3
 > 2. storage的config里添加配置 no_verify_ssl和restore_days
